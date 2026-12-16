@@ -1,0 +1,5 @@
+print("welcome to the shop")
+product=input("enter the name of your product:")
+price=float(input("enter the price of the product:"))
+quantity=int(input("enter the quantity of the product:"))
+print(f"{product} X {quantity} = Rs.{(price*quantity)}" )
