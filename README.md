@@ -16,7 +16,7 @@ These are some of the scripts I have written to practice and learn basics of Pyt
 
 ## Example
 
-## invoice.py :-
+## invoice.py
 ```
 welcome to the shop
 enter the name of your product:notebook
@@ -25,9 +25,9 @@ enter the quantity of the product:3
 notebook X 3 = Rs.136.5
 ```
 
-## greeter.py :-
+## greeter.py
 ```
 Enter your name: Aman
-enter your age: 18
+Enter your age: 18
 Hello Aman, next year you will be 19.
 ```
